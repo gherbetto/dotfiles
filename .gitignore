@@ -7,6 +7,9 @@
 yasb.log*
 
 # OS / editor
+.cursor
+.vscode
+.idea
 .DS_Store
 Thumbs.db
 
