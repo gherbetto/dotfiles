@@ -25,16 +25,16 @@ flowchart LR
 ### Windows
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/local-code/personal/dotfiles
-cd ~/local-code/personal/dotfiles
+git clone https://github.com/gherbetto/dotfiles.git ~/dev/dotfiles
+cd ~/dev/dotfiles
 pwsh -File bootstrap/windows.ps1
 ```
 
 ### Linux
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/local-code/personal/dotfiles
-cd ~/local-code/personal/dotfiles
+git clone https://github.com/gherbetto/dotfiles.git ~/dev/dotfiles
+cd ~/dev/dotfiles
 bash bootstrap/linux.sh
 ```
 
@@ -58,25 +58,25 @@ bash scripts/link.sh
 
 ## What's included
 
-| Tool | Config path | Platforms |
-|------|-------------|-----------|
-| WezTerm | `~/.wezterm.lua` | Windows, Linux |
-| Starship | `~/.config/starship.toml` | Windows, Linux |
-| Git | `~/.gitconfig` + `~/.gitconfig.local` | Windows, Linux |
-| PowerShell | `~/.config/powershell/user_profile.ps1` | Windows |
-| Bash | `~/.bashrc.dotfiles` (hooked from `~/.bashrc`) | Linux |
-| whkd | `~/.config/whkdrc` | Windows |
-| yasb | `~/.config/yasb/` | Windows |
-| komorebi-ui | `~/.config/komorebi-ui/` | Windows |
-| Scoop | `~/.config/scoop/` | Windows |
+| Tool        | Config path                                    | Platforms      |
+| ----------- | ---------------------------------------------- | -------------- |
+| WezTerm     | `~/.wezterm.lua`                               | Windows, Linux |
+| Starship    | `~/.config/starship.toml`                      | Windows, Linux |
+| Git         | `~/.gitconfig` + `~/.gitconfig.local`          | Windows, Linux |
+| PowerShell  | `~/.config/powershell/user_profile.ps1`        | Windows        |
+| Bash        | `~/.bashrc.dotfiles` (hooked from `~/.bashrc`) | Linux          |
+| whkd        | `~/.config/whkdrc`                             | Windows        |
+| yasb        | `~/.config/yasb/`                              | Windows        |
+| komorebi-ui | `~/.config/komorebi-ui/`                       | Windows        |
+| Scoop       | `~/.config/scoop/`                             | Windows        |
 
 ## Supported platforms
 
-| OS | Package manager | Bootstrap script |
-|----|-----------------|----------------|
-| Windows 10/11 | Scoop | `bootstrap/windows.ps1` |
-| Fedora / RHEL | dnf | `bootstrap/linux.sh` |
-| Debian / Ubuntu | apt | `bootstrap/linux.sh` |
+| OS              | Package manager | Bootstrap script        |
+| --------------- | --------------- | ----------------------- |
+| Windows 10/11   | Scoop           | `bootstrap/windows.ps1` |
+| Fedora / RHEL   | dnf             | `bootstrap/linux.sh`    |
+| Debian / Ubuntu | apt             | `bootstrap/linux.sh`    |
 
 ## PowerShell profile
 
@@ -93,18 +93,6 @@ If you previously kept PowerShell configs in OneDrive-synced Documents, you can 
 ## Windows symlinks
 
 For live sync between the repo and `$HOME`, enable **Developer Mode** in Windows Settings (System → For developers). Without it, `scripts/link.ps1` falls back to directory junctions and file copies.
-
-## Publish to GitHub
-
-```powershell
-cd ~/local-code/personal/dotfiles
-git add .
-git commit -m "Initial dotfiles setup"
-git remote add origin https://github.com/YOUR_USERNAME/dotfiles.git
-git push -u origin main
-```
-
-Then update the clone URL in this README.
 
 ## License
 
