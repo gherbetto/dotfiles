@@ -1,0 +1,16 @@
+# Machine-specific (never commit)
+**/.gitconfig.local
+**/gitconfig.local
+
+# Logs and runtime
+*.log
+yasb.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
+id_*

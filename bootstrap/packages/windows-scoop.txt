@@ -1,0 +1,10 @@
+# Scoop packages (installed via bootstrap/windows.ps1)
+git
+starship
+wezterm
+fnm
+fzf
+neovim
+ripgrep
+delta
+scoop

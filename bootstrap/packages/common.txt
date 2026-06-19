@@ -1,0 +1,11 @@
+# Shared tools installed on all platforms.
+# Used as documentation; install scripts map these to platform package names.
+
+git
+starship
+wezterm
+fnm
+fzf
+neovim
+ripgrep
+git-delta

@@ -1,0 +1,10 @@
+# Aliases
+alias g='git'
+alias vim='nvim'
+alias ll='ls -la'
+
+# Starship prompt (uses ~/.config/starship.toml)
+eval "$(starship init bash)"
+
+# Node version manager
+eval "$(fnm env --use-on-cd)"

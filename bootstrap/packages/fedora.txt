@@ -1,0 +1,11 @@
+# Fedora / RHEL family (dnf)
+git
+starship
+wezterm
+fzf
+neovim
+ripgrep
+git-delta
+curl
+wget
+unzip

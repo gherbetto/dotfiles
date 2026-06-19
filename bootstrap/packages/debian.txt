@@ -1,0 +1,14 @@
+# Debian / Ubuntu family (apt)
+git
+curl
+wget
+unzip
+fzf
+neovim
+ripgrep
+git-delta
+
+# Install separately (not in default repos):
+#   starship  — curl -sS https://starship.rs/install.sh | sh
+#   wezterm   — see https://wezfurlong.org/wezterm/install/linux.html
+#   fnm       — curl -fsSL https://fnm.vercel.app/install | bash

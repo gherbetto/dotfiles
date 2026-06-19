@@ -1,0 +1,11 @@
+# Copy to ~/.gitconfig.local and customize for your machine.
+# Windows example:
+# [core]
+#     editor = \"C:\\Users\\YOU\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
+#
+# Linux example:
+# [core]
+#     editor = nvim
+
+[core]
+	editor = nvim
